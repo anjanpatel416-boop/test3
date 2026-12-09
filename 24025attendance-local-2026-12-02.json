@@ -1,0 +1,2295 @@
+{
+  "format": 1,
+  "revision": 5,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "41ebc52a-a45f-4e1d-8dbc-738264db882e",
+      "number": "24999",
+      "name": "dtgvuy6",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "0ddf92e1-9bcc-4730-9787-4cfeb9802338",
+          "classId": "de6b85a2-71fd-43f3-8a52-b71aabc74818",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "f45385f7-1696-4001-af1f-e04d1834a418",
+      "number": "9",
+      "name": "サンプル学生 12",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "5174d203-dacd-42b2-aa08-aab14b672116",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "ef37c985-6998-4250-950e-b062a3db70a4",
+      "number": "10",
+      "name": "サンプル学生 12",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "14569c47-8fc9-4730-8ae3-7767ff272d4d",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "190e19aa-2500-4db5-a19b-f1c308248dc5",
+      "number": "11",
+      "name": "サンプル学生 12",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "3e5deaf6-11e3-4e3e-ac58-0832464ca93a",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "02c603b1-2a9a-460c-8481-c87b840e246d",
+      "number": "12",
+      "name": "サンプル学生 12",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "fc9121bb-6b3c-482d-a75c-a5bb7b581a4a",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "774fa741-c73a-45f0-89ea-e6c5e3cf515c",
+      "number": "13",
+      "name": "サンプル学生 13",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "9989a88b-de00-43fa-8ddf-de0032ba5402",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "5317b13b-cda8-4515-911e-c39eeeb5080d",
+      "number": "14",
+      "name": "サンプル学生 14",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "0b56b37f-2d9f-4bff-a168-2568b70d8495",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "0fba9b8d-e75d-4d44-aab9-0ddd274ce902",
+      "number": "15",
+      "name": "サンプル学生 15",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "6689e0aa-f164-4586-bd4d-a891e6b0dc2c",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "b23faef1-61de-4d59-86f4-843d5cf49ffe",
+      "number": "16",
+      "name": "サンプル学生 16",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "8ec6a1cc-0f95-4549-b3a9-35d9ff8bec4a",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "1dd43294-e10d-40be-99b6-895f85f67429",
+      "number": "17",
+      "name": "サンプル学生 17",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "a7648d2c-e32d-437e-94a8-b86af0152ef9",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "8a8a353a-dd79-4b6d-b0e4-4781477afea6",
+      "number": "18",
+      "name": "サンプル学生 18",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "0bafb742-8901-48eb-b6b9-3e5f448004cd",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "a578ee51-06a5-4355-943c-1f93b2bb628b",
+      "number": "19",
+      "name": "サンプル学生 19",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "ea2dfec7-737e-48bb-b9ca-91bfc2eb293a",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "08fe9d85-132a-4553-a7ac-e00c244989e5",
+      "number": "20",
+      "name": "サンプル学生 20",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "7c36f80d-60b7-4a61-8942-c509f41f3043",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "0fdb351e-eb3c-4758-a527-d75bf60856f9",
+      "number": "21",
+      "name": "サンプル学生 21",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "a075e104-485b-43c8-9113-e06e6e5f7308",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "ffc1a134-bae7-4f6e-8036-c137c8a261a5",
+      "number": "22",
+      "name": "サンプル学生 22",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "7e721dde-62ea-41ba-b781-408c4c3c6739",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "fda16c1b-a9a4-4706-9654-ea7bc90d5084",
+      "number": "23",
+      "name": "サンプル学生 23",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "60c28d3f-a30a-4393-ab69-36c46933fd47",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "49bd8a09-dcde-4b78-bb1a-c41b53751cc8",
+      "number": "24",
+      "name": "サンプル学生 24",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "48a5050a-284c-4c46-a4b0-1a519b5633c9",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "0da061d4-cb65-4a44-aae5-25f3afd1c9aa",
+      "number": "25",
+      "name": "サンプル学生 25",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "b153e752-9da9-4440-bd4c-394ce6bfbbdd",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "3e500063-2502-4d3c-b678-cd309ae0060e",
+      "number": "26",
+      "name": "サンプル学生 26",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "df390eb0-1110-4b73-aa75-61e51dd352d5",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "848e95c7-4c6a-4f59-91f5-f72c79495160",
+      "number": "27",
+      "name": "サンプル学生 27",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "ee3ad4c1-7b70-431a-96de-c60ad70fcb3f",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "594da28d-a170-4742-a3fd-21aec523883c",
+      "number": "28",
+      "name": "サンプル学生 28",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "14d35474-dee4-4912-a196-5931811db5e9",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "74ebc4b1-5685-40fd-b06a-64855be92289",
+      "number": "29",
+      "name": "サンプル学生 29",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "5e730466-5ae5-46d5-ad01-51488c357707",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "1f512497-945c-488a-a427-de9b21ef4da2",
+      "number": "30",
+      "name": "サンプル学生 30",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "ec2b3cd3-7190-47cc-b44f-698a63a8336c",
+          "classId": "be23e309-432b-4e40-88ef-de347978a937",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "c9994ffc-3919-4669-ac4f-6523943d09f9",
+      "number": "24081",
+      "name": "ニシャ",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "d0ecb693-66c8-4157-b024-e202313c2b79",
+          "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "dad4641c-0c5a-4d58-9703-91faf1196f26",
+      "number": "24090",
+      "name": "リテス",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "2f119cb7-9969-4c80-8823-85a0bc6491a1",
+          "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "b72310f7-89a6-4648-b4c6-37bce095ed85",
+      "number": "24105",
+      "name": "ドン",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "ce0015bc-08ea-44cf-a7c9-83c16451be93",
+          "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "b2c99a95-7c95-4051-9768-94e07d32d3d8",
+      "number": "24114",
+      "name": "ワッサラ",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "95c80d04-d8bc-41bc-9c51-7a5b393135d8",
+          "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "bd0bd04e-cb83-4112-89ff-3ce1be991d08",
+      "number": "24130",
+      "name": "マムン",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "5848399d-8d31-44dc-a403-98e4ceb83577",
+          "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "ecbcf4b4-bc1f-43ab-b05d-1093e20f5980",
+      "number": "24131",
+      "name": "クリスナ",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "b9f049bb-82fe-4c50-85f2-3f77e8be8409",
+          "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "155692da-72c9-4ed7-b6e8-de8ea0f69b54",
+      "number": "24132",
+      "name": "ロサン",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "e01e185c-7360-438f-bcf8-bc996cb7968d",
+          "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "e2d29946-2403-48b5-9ef9-a0ded3e77bff",
+      "number": "23133",
+      "name": "アンザン",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "fe3361fc-090e-46bf-82ee-f28dc7b69352",
+          "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    }
+  ],
+  "classes": [
+    {
+      "id": "de6b85a2-71fd-43f3-8a52-b71aabc74818",
+      "name": "101",
+      "year": "2026"
+    },
+    {
+      "id": "be23e309-432b-4e40-88ef-de347978a937",
+      "name": "1A",
+      "year": "2026"
+    },
+    {
+      "id": "f189eefd-2677-4eff-9392-77f0b857d1db",
+      "name": "3-2pm",
+      "year": "2026"
+    }
+  ],
+  "subjects": [],
+  "lessons": [],
+  "attendance": {},
+  "holidays": [],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "54d97802-c38f-48e4-b31d-834113338437",
+      "time": "2026-11-25T01:37:01.666Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "de6b85a2-71fd-43f3-8a52-b71aabc74818",
+      "before": null,
+      "after": {
+        "id": "de6b85a2-71fd-43f3-8a52-b71aabc74818",
+        "name": "101",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "a1c242c2-7d8f-49d3-87a2-94cdbfcf7f29",
+      "time": "2026-11-25T01:37:15.547Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "41ebc52a-a45f-4e1d-8dbc-738264db882e",
+      "before": null,
+      "after": {
+        "id": "41ebc52a-a45f-4e1d-8dbc-738264db882e",
+        "number": "24999",
+        "name": "dtgvuy6",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "0ddf92e1-9bcc-4730-9787-4cfeb9802338",
+            "classId": "de6b85a2-71fd-43f3-8a52-b71aabc74818",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "9b1c0266-aa5d-4b1f-a8cb-92886ca1961f",
+      "time": "2026-11-26T06:58:29.604Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "f45385f7-1696-4001-af1f-e04d1834a418",
+      "before": null,
+      "after": {
+        "id": "f45385f7-1696-4001-af1f-e04d1834a418",
+        "number": "9",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "5174d203-dacd-42b2-aa08-aab14b672116",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "5d24833c-4257-4424-b9e0-e86933803f87",
+      "time": "2026-11-26T06:58:29.604Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "ef37c985-6998-4250-950e-b062a3db70a4",
+      "before": null,
+      "after": {
+        "id": "ef37c985-6998-4250-950e-b062a3db70a4",
+        "number": "10",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "14569c47-8fc9-4730-8ae3-7767ff272d4d",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "4dc7a12c-fa64-4d5a-b149-5b25471da1db",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "190e19aa-2500-4db5-a19b-f1c308248dc5",
+      "before": null,
+      "after": {
+        "id": "190e19aa-2500-4db5-a19b-f1c308248dc5",
+        "number": "11",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "3e5deaf6-11e3-4e3e-ac58-0832464ca93a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "f488cda2-54e1-4d46-88e3-1d472cc0abc2",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "02c603b1-2a9a-460c-8481-c87b840e246d",
+      "before": null,
+      "after": {
+        "id": "02c603b1-2a9a-460c-8481-c87b840e246d",
+        "number": "12",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "fc9121bb-6b3c-482d-a75c-a5bb7b581a4a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "55badc3d-0046-48d0-87ba-2914ef7e57e6",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "774fa741-c73a-45f0-89ea-e6c5e3cf515c",
+      "before": null,
+      "after": {
+        "id": "774fa741-c73a-45f0-89ea-e6c5e3cf515c",
+        "number": "13",
+        "name": "サンプル学生 13",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "9989a88b-de00-43fa-8ddf-de0032ba5402",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "d6bd83ff-7260-4342-8c56-29ebcd6ed123",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "5317b13b-cda8-4515-911e-c39eeeb5080d",
+      "before": null,
+      "after": {
+        "id": "5317b13b-cda8-4515-911e-c39eeeb5080d",
+        "number": "14",
+        "name": "サンプル学生 14",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "0b56b37f-2d9f-4bff-a168-2568b70d8495",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "fdb3f80b-dc2e-44a8-a245-0299cdb8281b",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "0fba9b8d-e75d-4d44-aab9-0ddd274ce902",
+      "before": null,
+      "after": {
+        "id": "0fba9b8d-e75d-4d44-aab9-0ddd274ce902",
+        "number": "15",
+        "name": "サンプル学生 15",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "6689e0aa-f164-4586-bd4d-a891e6b0dc2c",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "16f61832-b6ee-42ed-911a-e6bcd086bbd7",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "b23faef1-61de-4d59-86f4-843d5cf49ffe",
+      "before": null,
+      "after": {
+        "id": "b23faef1-61de-4d59-86f4-843d5cf49ffe",
+        "number": "16",
+        "name": "サンプル学生 16",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "8ec6a1cc-0f95-4549-b3a9-35d9ff8bec4a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "d386f68b-3506-43d2-ad65-b4019231908a",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "1dd43294-e10d-40be-99b6-895f85f67429",
+      "before": null,
+      "after": {
+        "id": "1dd43294-e10d-40be-99b6-895f85f67429",
+        "number": "17",
+        "name": "サンプル学生 17",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "a7648d2c-e32d-437e-94a8-b86af0152ef9",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "188ff536-80e7-4c89-82c1-a52a405bc6ee",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "8a8a353a-dd79-4b6d-b0e4-4781477afea6",
+      "before": null,
+      "after": {
+        "id": "8a8a353a-dd79-4b6d-b0e4-4781477afea6",
+        "number": "18",
+        "name": "サンプル学生 18",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "0bafb742-8901-48eb-b6b9-3e5f448004cd",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "422d9289-4b56-4034-89eb-99a39190290c",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "a578ee51-06a5-4355-943c-1f93b2bb628b",
+      "before": null,
+      "after": {
+        "id": "a578ee51-06a5-4355-943c-1f93b2bb628b",
+        "number": "19",
+        "name": "サンプル学生 19",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ea2dfec7-737e-48bb-b9ca-91bfc2eb293a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "fae1d3af-efc5-4306-86a2-5a9f2187c39e",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "08fe9d85-132a-4553-a7ac-e00c244989e5",
+      "before": null,
+      "after": {
+        "id": "08fe9d85-132a-4553-a7ac-e00c244989e5",
+        "number": "20",
+        "name": "サンプル学生 20",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "7c36f80d-60b7-4a61-8942-c509f41f3043",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "1707898c-dbb3-4633-9668-d217a95e7406",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "0fdb351e-eb3c-4758-a527-d75bf60856f9",
+      "before": null,
+      "after": {
+        "id": "0fdb351e-eb3c-4758-a527-d75bf60856f9",
+        "number": "21",
+        "name": "サンプル学生 21",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "a075e104-485b-43c8-9113-e06e6e5f7308",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "b778d00f-5751-4768-bf13-ee1d8d95452d",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "ffc1a134-bae7-4f6e-8036-c137c8a261a5",
+      "before": null,
+      "after": {
+        "id": "ffc1a134-bae7-4f6e-8036-c137c8a261a5",
+        "number": "22",
+        "name": "サンプル学生 22",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "7e721dde-62ea-41ba-b781-408c4c3c6739",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "b41ac133-b8d3-4320-9b4f-bf24fa041783",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "fda16c1b-a9a4-4706-9654-ea7bc90d5084",
+      "before": null,
+      "after": {
+        "id": "fda16c1b-a9a4-4706-9654-ea7bc90d5084",
+        "number": "23",
+        "name": "サンプル学生 23",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "60c28d3f-a30a-4393-ab69-36c46933fd47",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "a07d5158-4dd7-48e3-aa25-ebbf303434a1",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "49bd8a09-dcde-4b78-bb1a-c41b53751cc8",
+      "before": null,
+      "after": {
+        "id": "49bd8a09-dcde-4b78-bb1a-c41b53751cc8",
+        "number": "24",
+        "name": "サンプル学生 24",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "48a5050a-284c-4c46-a4b0-1a519b5633c9",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "382843f3-5850-45dd-adb1-65e01e3871b2",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "0da061d4-cb65-4a44-aae5-25f3afd1c9aa",
+      "before": null,
+      "after": {
+        "id": "0da061d4-cb65-4a44-aae5-25f3afd1c9aa",
+        "number": "25",
+        "name": "サンプル学生 25",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "b153e752-9da9-4440-bd4c-394ce6bfbbdd",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "b9a9a0e0-540e-4081-8306-b0d00fb43568",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "3e500063-2502-4d3c-b678-cd309ae0060e",
+      "before": null,
+      "after": {
+        "id": "3e500063-2502-4d3c-b678-cd309ae0060e",
+        "number": "26",
+        "name": "サンプル学生 26",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "df390eb0-1110-4b73-aa75-61e51dd352d5",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "059c883c-0287-402c-97d8-a26c9212680a",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "848e95c7-4c6a-4f59-91f5-f72c79495160",
+      "before": null,
+      "after": {
+        "id": "848e95c7-4c6a-4f59-91f5-f72c79495160",
+        "number": "27",
+        "name": "サンプル学生 27",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ee3ad4c1-7b70-431a-96de-c60ad70fcb3f",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "8904ecca-d3e1-425a-bb83-b36c1b0f897d",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "594da28d-a170-4742-a3fd-21aec523883c",
+      "before": null,
+      "after": {
+        "id": "594da28d-a170-4742-a3fd-21aec523883c",
+        "number": "28",
+        "name": "サンプル学生 28",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "14d35474-dee4-4912-a196-5931811db5e9",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "c375fa82-1ac8-45f9-9cb7-f06a5eab3332",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "74ebc4b1-5685-40fd-b06a-64855be92289",
+      "before": null,
+      "after": {
+        "id": "74ebc4b1-5685-40fd-b06a-64855be92289",
+        "number": "29",
+        "name": "サンプル学生 29",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "5e730466-5ae5-46d5-ad01-51488c357707",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "238c1737-9b19-42c9-ac34-1ad56a57eae2",
+      "time": "2026-11-26T06:58:29.605Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "1f512497-945c-488a-a427-de9b21ef4da2",
+      "before": null,
+      "after": {
+        "id": "1f512497-945c-488a-a427-de9b21ef4da2",
+        "number": "30",
+        "name": "サンプル学生 30",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ec2b3cd3-7190-47cc-b44f-698a63a8336c",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "0a5a58e0-3b3f-4922-930f-3ad814a624fc",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "f45385f7-1696-4001-af1f-e04d1834a418",
+      "before": {
+        "id": "f45385f7-1696-4001-af1f-e04d1834a418",
+        "number": "9",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "5174d203-dacd-42b2-aa08-aab14b672116",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "f45385f7-1696-4001-af1f-e04d1834a418",
+        "number": "9",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "5174d203-dacd-42b2-aa08-aab14b672116",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "3362f110-3a88-4ead-8caa-124c52f68b52",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "ef37c985-6998-4250-950e-b062a3db70a4",
+      "before": {
+        "id": "ef37c985-6998-4250-950e-b062a3db70a4",
+        "number": "10",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "14569c47-8fc9-4730-8ae3-7767ff272d4d",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "ef37c985-6998-4250-950e-b062a3db70a4",
+        "number": "10",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "14569c47-8fc9-4730-8ae3-7767ff272d4d",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "1ce932f0-02fb-4f38-a160-371f6ee020be",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "190e19aa-2500-4db5-a19b-f1c308248dc5",
+      "before": {
+        "id": "190e19aa-2500-4db5-a19b-f1c308248dc5",
+        "number": "11",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "3e5deaf6-11e3-4e3e-ac58-0832464ca93a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "190e19aa-2500-4db5-a19b-f1c308248dc5",
+        "number": "11",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "3e5deaf6-11e3-4e3e-ac58-0832464ca93a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "4f49999c-ba7d-4381-adba-00cf7d949269",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "02c603b1-2a9a-460c-8481-c87b840e246d",
+      "before": {
+        "id": "02c603b1-2a9a-460c-8481-c87b840e246d",
+        "number": "12",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "fc9121bb-6b3c-482d-a75c-a5bb7b581a4a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "02c603b1-2a9a-460c-8481-c87b840e246d",
+        "number": "12",
+        "name": "サンプル学生 12",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "fc9121bb-6b3c-482d-a75c-a5bb7b581a4a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "3954df0c-eca6-405c-8686-114e4957fc74",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "774fa741-c73a-45f0-89ea-e6c5e3cf515c",
+      "before": {
+        "id": "774fa741-c73a-45f0-89ea-e6c5e3cf515c",
+        "number": "13",
+        "name": "サンプル学生 13",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "9989a88b-de00-43fa-8ddf-de0032ba5402",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "774fa741-c73a-45f0-89ea-e6c5e3cf515c",
+        "number": "13",
+        "name": "サンプル学生 13",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "9989a88b-de00-43fa-8ddf-de0032ba5402",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "88f8d008-6cc5-43bb-a38d-024d532953c6",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "5317b13b-cda8-4515-911e-c39eeeb5080d",
+      "before": {
+        "id": "5317b13b-cda8-4515-911e-c39eeeb5080d",
+        "number": "14",
+        "name": "サンプル学生 14",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "0b56b37f-2d9f-4bff-a168-2568b70d8495",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "5317b13b-cda8-4515-911e-c39eeeb5080d",
+        "number": "14",
+        "name": "サンプル学生 14",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "0b56b37f-2d9f-4bff-a168-2568b70d8495",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "7111582f-4033-4850-9f3e-45bf4ed6388b",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "0fba9b8d-e75d-4d44-aab9-0ddd274ce902",
+      "before": {
+        "id": "0fba9b8d-e75d-4d44-aab9-0ddd274ce902",
+        "number": "15",
+        "name": "サンプル学生 15",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "6689e0aa-f164-4586-bd4d-a891e6b0dc2c",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "0fba9b8d-e75d-4d44-aab9-0ddd274ce902",
+        "number": "15",
+        "name": "サンプル学生 15",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "6689e0aa-f164-4586-bd4d-a891e6b0dc2c",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "e9c2d4bb-4c77-46f9-860b-fff4bcc2552e",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "b23faef1-61de-4d59-86f4-843d5cf49ffe",
+      "before": {
+        "id": "b23faef1-61de-4d59-86f4-843d5cf49ffe",
+        "number": "16",
+        "name": "サンプル学生 16",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "8ec6a1cc-0f95-4549-b3a9-35d9ff8bec4a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "b23faef1-61de-4d59-86f4-843d5cf49ffe",
+        "number": "16",
+        "name": "サンプル学生 16",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "8ec6a1cc-0f95-4549-b3a9-35d9ff8bec4a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "f3351e61-a568-464d-91be-6206fe017af4",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "1dd43294-e10d-40be-99b6-895f85f67429",
+      "before": {
+        "id": "1dd43294-e10d-40be-99b6-895f85f67429",
+        "number": "17",
+        "name": "サンプル学生 17",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "a7648d2c-e32d-437e-94a8-b86af0152ef9",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "1dd43294-e10d-40be-99b6-895f85f67429",
+        "number": "17",
+        "name": "サンプル学生 17",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "a7648d2c-e32d-437e-94a8-b86af0152ef9",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "6994c679-fe3b-4f26-9d0d-76af4bcc498a",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "8a8a353a-dd79-4b6d-b0e4-4781477afea6",
+      "before": {
+        "id": "8a8a353a-dd79-4b6d-b0e4-4781477afea6",
+        "number": "18",
+        "name": "サンプル学生 18",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "0bafb742-8901-48eb-b6b9-3e5f448004cd",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "8a8a353a-dd79-4b6d-b0e4-4781477afea6",
+        "number": "18",
+        "name": "サンプル学生 18",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "0bafb742-8901-48eb-b6b9-3e5f448004cd",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "685f0b20-75da-409e-99d0-4bea706e4c60",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "a578ee51-06a5-4355-943c-1f93b2bb628b",
+      "before": {
+        "id": "a578ee51-06a5-4355-943c-1f93b2bb628b",
+        "number": "19",
+        "name": "サンプル学生 19",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ea2dfec7-737e-48bb-b9ca-91bfc2eb293a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "a578ee51-06a5-4355-943c-1f93b2bb628b",
+        "number": "19",
+        "name": "サンプル学生 19",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ea2dfec7-737e-48bb-b9ca-91bfc2eb293a",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "ecb6875f-1739-4b2a-a19b-75e54ea16f23",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "08fe9d85-132a-4553-a7ac-e00c244989e5",
+      "before": {
+        "id": "08fe9d85-132a-4553-a7ac-e00c244989e5",
+        "number": "20",
+        "name": "サンプル学生 20",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "7c36f80d-60b7-4a61-8942-c509f41f3043",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "08fe9d85-132a-4553-a7ac-e00c244989e5",
+        "number": "20",
+        "name": "サンプル学生 20",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "7c36f80d-60b7-4a61-8942-c509f41f3043",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "0b85ab49-874c-4bbf-b86d-81732d97d9f4",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "0fdb351e-eb3c-4758-a527-d75bf60856f9",
+      "before": {
+        "id": "0fdb351e-eb3c-4758-a527-d75bf60856f9",
+        "number": "21",
+        "name": "サンプル学生 21",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "a075e104-485b-43c8-9113-e06e6e5f7308",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "0fdb351e-eb3c-4758-a527-d75bf60856f9",
+        "number": "21",
+        "name": "サンプル学生 21",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "a075e104-485b-43c8-9113-e06e6e5f7308",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "2ca778d6-d80a-4e7b-b6e4-58138a6a6212",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "ffc1a134-bae7-4f6e-8036-c137c8a261a5",
+      "before": {
+        "id": "ffc1a134-bae7-4f6e-8036-c137c8a261a5",
+        "number": "22",
+        "name": "サンプル学生 22",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "7e721dde-62ea-41ba-b781-408c4c3c6739",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "ffc1a134-bae7-4f6e-8036-c137c8a261a5",
+        "number": "22",
+        "name": "サンプル学生 22",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "7e721dde-62ea-41ba-b781-408c4c3c6739",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "9f272634-ef34-4d6e-a535-16493367d24b",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "fda16c1b-a9a4-4706-9654-ea7bc90d5084",
+      "before": {
+        "id": "fda16c1b-a9a4-4706-9654-ea7bc90d5084",
+        "number": "23",
+        "name": "サンプル学生 23",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "60c28d3f-a30a-4393-ab69-36c46933fd47",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "fda16c1b-a9a4-4706-9654-ea7bc90d5084",
+        "number": "23",
+        "name": "サンプル学生 23",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "60c28d3f-a30a-4393-ab69-36c46933fd47",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "83cea8ad-3a87-4102-838a-584eaa34e264",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "49bd8a09-dcde-4b78-bb1a-c41b53751cc8",
+      "before": {
+        "id": "49bd8a09-dcde-4b78-bb1a-c41b53751cc8",
+        "number": "24",
+        "name": "サンプル学生 24",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "48a5050a-284c-4c46-a4b0-1a519b5633c9",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "49bd8a09-dcde-4b78-bb1a-c41b53751cc8",
+        "number": "24",
+        "name": "サンプル学生 24",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "48a5050a-284c-4c46-a4b0-1a519b5633c9",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "5de8043a-77e7-45df-998c-9fc6ad3640e2",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "0da061d4-cb65-4a44-aae5-25f3afd1c9aa",
+      "before": {
+        "id": "0da061d4-cb65-4a44-aae5-25f3afd1c9aa",
+        "number": "25",
+        "name": "サンプル学生 25",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "b153e752-9da9-4440-bd4c-394ce6bfbbdd",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "0da061d4-cb65-4a44-aae5-25f3afd1c9aa",
+        "number": "25",
+        "name": "サンプル学生 25",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "b153e752-9da9-4440-bd4c-394ce6bfbbdd",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "9776a6bf-e72d-4a43-a2fd-8e02e06b4900",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "3e500063-2502-4d3c-b678-cd309ae0060e",
+      "before": {
+        "id": "3e500063-2502-4d3c-b678-cd309ae0060e",
+        "number": "26",
+        "name": "サンプル学生 26",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "df390eb0-1110-4b73-aa75-61e51dd352d5",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "3e500063-2502-4d3c-b678-cd309ae0060e",
+        "number": "26",
+        "name": "サンプル学生 26",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "df390eb0-1110-4b73-aa75-61e51dd352d5",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "a5f1d64f-7ec2-4329-8b84-c2797bc31e78",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "848e95c7-4c6a-4f59-91f5-f72c79495160",
+      "before": {
+        "id": "848e95c7-4c6a-4f59-91f5-f72c79495160",
+        "number": "27",
+        "name": "サンプル学生 27",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ee3ad4c1-7b70-431a-96de-c60ad70fcb3f",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "848e95c7-4c6a-4f59-91f5-f72c79495160",
+        "number": "27",
+        "name": "サンプル学生 27",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ee3ad4c1-7b70-431a-96de-c60ad70fcb3f",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "1b46dadb-b754-4585-857f-c726780a6262",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "594da28d-a170-4742-a3fd-21aec523883c",
+      "before": {
+        "id": "594da28d-a170-4742-a3fd-21aec523883c",
+        "number": "28",
+        "name": "サンプル学生 28",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "14d35474-dee4-4912-a196-5931811db5e9",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "594da28d-a170-4742-a3fd-21aec523883c",
+        "number": "28",
+        "name": "サンプル学生 28",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "14d35474-dee4-4912-a196-5931811db5e9",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "ef2ec315-8452-4a83-b06a-de31e310aaeb",
+      "time": "2026-11-26T07:00:18.766Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "74ebc4b1-5685-40fd-b06a-64855be92289",
+      "before": {
+        "id": "74ebc4b1-5685-40fd-b06a-64855be92289",
+        "number": "29",
+        "name": "サンプル学生 29",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "5e730466-5ae5-46d5-ad01-51488c357707",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "74ebc4b1-5685-40fd-b06a-64855be92289",
+        "number": "29",
+        "name": "サンプル学生 29",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "5e730466-5ae5-46d5-ad01-51488c357707",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "a5a4c38f-5fea-4126-a5e6-5eb65d479db9",
+      "time": "2026-11-26T07:00:18.767Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿更新",
+      "target": "1f512497-945c-488a-a427-de9b21ef4da2",
+      "before": {
+        "id": "1f512497-945c-488a-a427-de9b21ef4da2",
+        "number": "30",
+        "name": "サンプル学生 30",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ec2b3cd3-7190-47cc-b44f-698a63a8336c",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "after": {
+        "id": "1f512497-945c-488a-a427-de9b21ef4da2",
+        "number": "30",
+        "name": "サンプル学生 30",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ec2b3cd3-7190-47cc-b44f-698a63a8336c",
+            "classId": "be23e309-432b-4e40-88ef-de347978a937",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "abc"
+    },
+    {
+      "id": "a5b66ef3-18d6-4cdb-9b6c-83e3b63121ff",
+      "time": "2026-11-26T07:03:19.909Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "c9994ffc-3919-4669-ac4f-6523943d09f9",
+      "before": null,
+      "after": {
+        "id": "c9994ffc-3919-4669-ac4f-6523943d09f9",
+        "number": "24081",
+        "name": "ニシャ",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "d0ecb693-66c8-4157-b024-e202313c2b79",
+            "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "3befa0f5-ba15-41ae-875b-3a07a9ba3936",
+      "time": "2026-11-26T07:03:19.909Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "dad4641c-0c5a-4d58-9703-91faf1196f26",
+      "before": null,
+      "after": {
+        "id": "dad4641c-0c5a-4d58-9703-91faf1196f26",
+        "number": "24090",
+        "name": "リテス",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "2f119cb7-9969-4c80-8823-85a0bc6491a1",
+            "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "b218e507-7c6b-4a36-9d86-ffe88a1c6e32",
+      "time": "2026-11-26T07:03:19.909Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "b72310f7-89a6-4648-b4c6-37bce095ed85",
+      "before": null,
+      "after": {
+        "id": "b72310f7-89a6-4648-b4c6-37bce095ed85",
+        "number": "24105",
+        "name": "ドン",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "ce0015bc-08ea-44cf-a7c9-83c16451be93",
+            "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "a4f40571-8768-4521-9717-3c9b7e24bc4e",
+      "time": "2026-11-26T07:03:19.909Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "b2c99a95-7c95-4051-9768-94e07d32d3d8",
+      "before": null,
+      "after": {
+        "id": "b2c99a95-7c95-4051-9768-94e07d32d3d8",
+        "number": "24114",
+        "name": "ワッサラ",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "95c80d04-d8bc-41bc-9c51-7a5b393135d8",
+            "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "6b1252f0-f301-41d2-baac-72b83d6c85f7",
+      "time": "2026-11-26T07:03:19.909Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "bd0bd04e-cb83-4112-89ff-3ce1be991d08",
+      "before": null,
+      "after": {
+        "id": "bd0bd04e-cb83-4112-89ff-3ce1be991d08",
+        "number": "24130",
+        "name": "マムン",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "5848399d-8d31-44dc-a403-98e4ceb83577",
+            "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "cf95a41b-5174-4fe4-b0d0-7a585c036aaa",
+      "time": "2026-11-26T07:03:19.909Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "ecbcf4b4-bc1f-43ab-b05d-1093e20f5980",
+      "before": null,
+      "after": {
+        "id": "ecbcf4b4-bc1f-43ab-b05d-1093e20f5980",
+        "number": "24131",
+        "name": "クリスナ",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "b9f049bb-82fe-4c50-85f2-3f77e8be8409",
+            "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "ce3b53c3-6d79-4061-8b8f-8a5ca3276a28",
+      "time": "2026-11-26T07:03:19.909Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "155692da-72c9-4ed7-b6e8-de8ea0f69b54",
+      "before": null,
+      "after": {
+        "id": "155692da-72c9-4ed7-b6e8-de8ea0f69b54",
+        "number": "24132",
+        "name": "ロサン",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "e01e185c-7360-438f-bcf8-bc996cb7968d",
+            "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    },
+    {
+      "id": "dd665ae9-2294-4111-8cb3-3e9893f0d7bf",
+      "time": "2026-11-26T07:03:19.909Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "名簿新規",
+      "target": "e2d29946-2403-48b5-9ef9-a0ded3e77bff",
+      "before": null,
+      "after": {
+        "id": "e2d29946-2403-48b5-9ef9-a0ded3e77bff",
+        "number": "23133",
+        "name": "アンザン",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "fe3361fc-090e-46bf-82ee-f28dc7b69352",
+            "classId": "f189eefd-2677-4eff-9392-77f0b857d1db",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": "名簿取込"
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
